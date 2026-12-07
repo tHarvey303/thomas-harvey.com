@@ -1,5 +1,19 @@
 [
  {
+  "title": "The rise of the Hubble sequence: bulge-disk growth and galaxy quenching from z=4 to z=0",
+  "authors": "Quilley L., Conselice C.J. … Harvey T., et al.",
+  "position": 5,
+  "n_authors": 10,
+  "first_author": false,
+  "journal": "arXiv",
+  "year": 2026,
+  "month": 12,
+  "doi": null,
+  "arxiv": "2612.06031",
+  "url": "https://arxiv.org/abs/2612.06031",
+  "abstract": "JWST observations have shown that the Hubble sequence is already in place by at least $z\\sim4$ and perhaps at even earlier times. To retrace its history, we leverage the JWST COSMOS-Web morphological catalogue to identify and then analyse bulge+disk systems in galaxies at masses $M_\\star > 10^9 M_\\odot$. We perform SED-fitting of the bulge and disk photometry separately to derive stellar masses, and compute size--mass relations for these components over the redshift range $0 < z < 4$. We find that the disk size--mass relation is consistent with a scenario whereby disks grow through halo gas accretion, whereas the less tight size--mass relations for bulges may be due to several mechanisms (mergers, secular evolution) all contributing together. We model the evolution of the mix of morphologies by looking at the frequency of bulge+disk systems, and the variation in the distribution of bulge-to-total ratios $B/T$ by modelling $P(B/T \\mid M_\\star, z)$ with Beta distributions. High-mass galaxies are more bulge-dominated, but there is also a transition from more disk-dominated towards more bulge-dominated galaxies with cosmic time, occurring sooner and faster for the more massive systems, indicative of morphological downsizing. Finally, we investigate the consequence of morphological transformations on the star-forming state of galaxies. Using random forest classifiers, we identify bulge mass as the strongest predictor of quenching, therefore relating bulge growth with galaxy quenching."
+ },
+ {
   "title": "Euclid: Data Release 1 (DR1) - First NISP emission-line maps: Methodology, validation, and applications to galaxy evolution",
   "authors": "Gabarra L., Granett B.R. … Harvey T., et al.",
   "position": 15,
